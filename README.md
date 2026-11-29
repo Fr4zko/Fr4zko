@@ -25,6 +25,7 @@
 ##
 
 <div>
+  <a href="https://github.com/Fr4zko">
   <img src="https://github-readme-stats.vercel.app/api?username=Fr4zko&theme=github_dark&show_icons=true">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fr4zko&theme=github_dark&show_icons=true">
 </div>
